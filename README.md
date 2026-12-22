@@ -2,6 +2,8 @@
 
 ### Empowering Communities Through Digital Literacy and Awareness.
 
+---
+
 ## 🌟 About the Project
 
 Digital Udaan is a campaign website concept designed to promote digital literacy and empower underserved communities through technology and digital education.
@@ -18,9 +20,8 @@ The main goal of this campaign is to spread awareness about digital education, e
 
 - **Campaign Introduction:** Explore the purpose and vision of Digital Udaan.
 - **About the Campaign:** Understand the importance of digital literacy and inclusion.
-- **Mission Highlights:** Discover the campaign's key focus areas.
+- **Mission Highlights:** Discover the campaign's four key focus areas.
 - **Campaign Goals:** Explore the proposed goals and expected impact.
-- **Campaign Activities:** Learn about the initiatives planned to promote digital awareness and education.
 - **Get Involved:** Discover opportunities to participate in the campaign.
 - **Volunteer Support:** Find ways to contribute time and skills.
 - **Support the Campaign:** Explore ways to support the foundation's mission.
@@ -31,10 +32,10 @@ The main goal of this campaign is to spread awareness about digital education, e
 
 Digital Udaan focuses on four important areas:
 
-1. Digital Education for Children
-2. Women's Digital Empowerment
-3. Youth Skill Development
-4. Digital Awareness and Safety
+1. **Digital Education for Children**
+2. **Women's Digital Empowerment**
+3. **Youth Skill Development**
+4. **Digital Awareness and Safety**
 
 ## 🎯 Campaign Objectives
 
@@ -63,39 +64,43 @@ Everyone can contribute to the campaign in different ways:
 - **Spread Awareness:** Help more people understand the importance of digital literacy.
 - **Support the Foundation:** Explore ways to support InAmigos Foundation's initiatives.
 
+---
+
 ## 📸 Website Screenshots
 
-### Page 1 – Homepage
+### 1. Homepage
 
-![Homepage](Website-Screenshots/Page%201.png)
+![Digital Udaan Homepage](Website-Screenshots/Page%201.png)
 
-### Page 2 – About the Campaign
+### 2. About the Campaign
 
-![About the Campaign](Website-Screenshots/Page%202.png)
+![About Digital Udaan](Website-Screenshots/Page%202.png)
 
-### Page 3 – Campaign Mission
+### 3. Campaign Mission
 
-![Campaign Mission](Website-Screenshots/Page%203.png)
+![Digital Udaan Campaign Mission](Website-Screenshots/Page%203.png)
 
-### Page 4 – Campaign Goals and Impact
+### 4. Campaign Goals and Impact
 
-![Campaign Goals and Impact](Website-Screenshots/Page%204.png)
+![Digital Udaan Campaign Goals](Website-Screenshots/Page%204.png)
 
-### Page 5 – Campaign Activities
+### 5. Get Involved
 
-![Campaign Activities](Website-Screenshots/Page%205.png)
+![Get Involved with Digital Udaan](Website-Screenshots/Page%205.png)
 
-### Page 6 – Get Involved
+### 6. Support the Campaign
 
-![Get Involved](Website-Screenshots/Page%206.png)
+![Support Digital Udaan Campaign](Website-Screenshots/Page%206.png)
 
-### Page 7 – Support the Campaign
+### 7. Contact Section
 
-![Support the Campaign](Website-Screenshots/Page%207.png)
+![Digital Udaan Contact Section](Website-Screenshots/Page%207.png)
 
-### Page 8 – Contact Section
+### 8. Footer
 
-![Contact Section](Website-Screenshots/Page%208.png)
+![Digital Udaan Website Footer](Website-Screenshots/Page%208.png)
+
+---
 
 ## 🛠️ Technologies Used
 
